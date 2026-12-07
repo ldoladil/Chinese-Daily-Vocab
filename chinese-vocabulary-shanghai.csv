@@ -1,0 +1,509 @@
+chinese,pinyin,english,french,theme,hsk_level_estimate,months_noted,source,hsk5_priority
+窗户,chuānghu,window,fenêtre,"Daily life, home & appearance",3,2026-04;2026-08,collected,yes
+肥皂 / 香皂,féizào / xiāngzào,soap / toilet soap,savon / savon de toilette,"Daily life, home & appearance",4,2026-04,collected,yes
+床单,chuángdān,bed sheet,drap de lit,"Daily life, home & appearance",4,2026-04,collected,yes
+冰箱,bīngxiāng,fridge,réfrigérateur,"Daily life, home & appearance",3,2026-06,collected,yes
+拖鞋,tuōxié,"slippers, flip-flops","chaussons, claquettes","Daily life, home & appearance",5,2026-06,collected,yes
+凉鞋,liángxié,sandals,sandales,"Daily life, home & appearance",5,2026-06,collected,yes
+洞洞鞋,dòngdòngxié,"Crocs, clogs with holes","Crocs, sabots à trous","Daily life, home & appearance",6+,2026-06,collected,no
+行李箱,xínglixiāng,suitcase,valise,"Daily life, home & appearance",3,2026-08,collected,yes
+钥匙,yàoshi,key,clé,"Daily life, home & appearance",3,2026-08,collected,yes
+整齐,zhěngqí,"tidy, neat","bien rangé, ordonné","Daily life, home & appearance",3,2026-08;2026-10,collected,yes
+收纳,shōunà,"storage, home organizing","rangement, organisation (tendance « home organizing »)","Daily life, home & appearance",6,,suggested,yes
+长得,zhǎngde,to look (physically),avoir tel physique (长得很高),"Daily life, home & appearance",3,2026-08,collected,yes
+化妆,huàzhuāng,to put on makeup; makeup,"se maquiller, maquillage","Daily life, home & appearance",4,2026-09,collected,yes
+刮胡子,guā húzi,to shave,se raser,"Daily life, home & appearance",5,2026-10,collected,yes
+天生的卷发,tiānshēng de juǎnfà,naturally curly hair,cheveux naturellement bouclés,"Daily life, home & appearance",5,2026-10,collected,yes
+穿搭,chuāndā,"way of dressing, outfit","façon de s'habiller, « outfit »","Daily life, home & appearance",6+,2026-05,collected,no
+拍立得,pāilìdé,"Polaroid, instant camera","Polaroid, appareil instantané","Daily life, home & appearance",6+,2026-10,collected,no
+宠物 / 养宠物,chǒngwù / yǎng chǒngwù,pet / to keep a pet,animal de compagnie / avoir un animal,"Daily life, home & appearance",5,2026-10,collected,yes
+晾衣服,liàng yīfu,to hang laundry to dry,étendre le linge,"Daily life, home & appearance",5,,suggested,yes
+镜子,jìngzi,mirror,miroir,"Daily life, home & appearance",4,2026-11,collected,yes
+剪刀,jiǎndāo,scissors,ciseaux,"Daily life, home & appearance",5,2026-11,collected,yes
+雨衣,yǔyī,raincoat,imperméable,"Daily life, home & appearance",5,2026-11,collected,no
+裙子,qúnzi,"skirt, dress","jupe, robe","Daily life, home & appearance",3,2026-11,collected,no
+保湿霜,bǎoshīshuāng,moisturizing cream,crème hydratante,"Daily life, home & appearance",6+,2026-11,collected,no
+秃,tū,bald,chauve,"Daily life, home & appearance",6,2026-11,collected,no
+明亮,míngliàng,"bright, well-lit",lumineux,"Daily life, home & appearance",5,2026-11,collected,yes
+印记,yìnjì,"mark, imprint","marque, empreinte","Daily life, home & appearance",6,2026-11,collected,no
+吐,tù / tǔ,to vomit / to spit,vomir (tù) / cracher (tǔ),"Body, health & well-being",3,2026-04,collected,yes
+出汗,chūhàn,to sweat,transpirer,"Body, health & well-being",3,2026-04;2026-05,collected,yes
+舌头,shétou,tongue,langue (organe),"Body, health & well-being",4,2026-04,collected,yes
+记性,jìxing,memory (ability),mémoire (faculté),"Body, health & well-being",5,2026-04,collected,yes
+消化,xiāohuà,to digest,digérer (aussi au figuré),"Body, health & well-being",4,2026-05,collected,yes
+传染,chuánrǎn,"to infect, be contagious","contaminer, être contagieux","Body, health & well-being",4,2026-05,collected,yes
+会诊,huìzhěn,joint medical consultation,consultation médicale collégiale,"Body, health & well-being",6+,2026-05,collected,no
+血管,xuèguǎn,blood vessel,vaisseau sanguin,"Body, health & well-being",6+,2026-06,collected,no
+检查,jiǎnchá,to check; medical check-up,"examiner, contrôle médical","Body, health & well-being",3,2026-08,collected,yes
+牙齿,yáchǐ,teeth,dents,"Body, health & well-being",3,2026-08,collected,yes
+开药,kāiyào,to prescribe medicine,prescrire des médicaments,"Body, health & well-being",4,2026-08,collected,yes
+手术,shǒushù,surgery,opération chirurgicale,"Body, health & well-being",4,2026-10,collected,yes
+调养,tiáoyǎng,to recuperate (TCM approach),se refaire une santé (approche MTC),"Body, health & well-being",5,2026-08;2026-10,collected,yes
+养生,yǎngshēng,to look after one's health,entretenir sa santé au quotidien,"Body, health & well-being",6,,suggested,yes
+熬夜,áoyè,to stay up late,"veiller tard, faire nuit blanche","Body, health & well-being",6,,suggested,yes
+挂号,guàhào,to register (at a hospital),prendre un numéro (hôpital),"Body, health & well-being",5,,suggested,yes
+碳水化合物 (碳水),tànshuǐ huàhéwù (tànshuǐ),carbohydrates,glucides,"Body, health & well-being",6+,2026-08,collected,no
+顺畅,shùnchàng,"smooth, unobstructed","fluide, sans accroc (呼吸顺畅)","Body, health & well-being",5,2026-09,collected,yes
+愈合,yùhé,to heal (a wound),cicatriser (伤口愈合),"Body, health & well-being",5,2026-09,collected,yes
+拉伸 / 拉伸肌肉,lāshēn / lāshēn jīròu,to stretch / to stretch muscles,étirer / s'étirer les muscles,"Body, health & well-being",5,2026-10,collected,yes
+溺水,nìshuǐ,to drown; drowning,"se noyer, noyade","Body, health & well-being",6+,2026-08,collected,no
+手腕,shǒuwàn,wrist,poignet,"Body, health & well-being",5,2026-11,collected,no
+肘,zhǒu,elbow,coude,"Body, health & well-being",6,2026-11,collected,no
+麻木,mámù,numb; apathetic,engourdi ; apathique,"Body, health & well-being",6,2026-11,collected,yes
+症状,zhèngzhuàng,symptom,symptôme,"Body, health & well-being",6,2026-11,collected,yes
+早期症状,zǎoqī zhèngzhuàng,early symptoms,premiers symptômes,"Body, health & well-being",6,2026-11,collected,no
+伤口,shāngkǒu,wound,"blessure, plaie","Body, health & well-being",5,2026-11,collected,yes
+磕到,kē dào,"to bump (one's head, knee)",se cogner,"Body, health & well-being",6+,2026-11,collected,no
+口福,kǒufú,the luck of eating well,la chance de bien manger,Food & cuisine,5,2026-04,collected,no
+香料,xiāngliào,spices,"épices, aromates",Food & cuisine,5,2026-04,collected,no
+盖浇饭,gàijiāofàn,rice topped with a dish,plat servi sur du riz,Food & cuisine,6+,2026-04,collected,no
+瓜子,guāzǐ,seeds for snacking,graines (tournesol…) à grignoter,Food & cuisine,6+,2026-04,collected,no
+莴笋,wōsǔn,"celtuce, stem lettuce",laitue-asperge (celtuce),Food & cuisine,6+,2026-04,collected,no
+香香软软,xiāngxiāng ruǎnruǎn,fragrant and fluffy,parfumé et tout moelleux (forme AABB),Food & cuisine,6+,2026-05,collected,no
+正宗,zhèngzōng,authentic,"authentique, véritable",Food & cuisine,5,2026-06,collected,no
+顶饱,dǐngbǎo,filling,"bourratif, qui cale",Food & cuisine,6+,2026-06,collected,no
+小龙虾,xiǎolóngxiā,crayfish,écrevisses,Food & cuisine,6+,2026-06,collected,no
+奶皮子酸奶,nǎipízi suānnǎi,milk-skin yogurt,yaourt à la peau de lait,Food & cuisine,6+,2026-06,collected,no
+熟 / 生,shú (oral shóu) / shēng,cooked / raw; familiar / unfamiliar,cuit / cru ; familier / inconnu,Food & cuisine,4,2026-08,collected,no
+肠粉,chángfěn,steamed rice-noodle roll,rouleau de riz vapeur (cantonais),Food & cuisine,6+,2026-08,collected,no
+袋泡茶,dàipàochá,tea bag,thé en sachet,Food & cuisine,6+,2026-08,collected,no
+番茄酱,fānqiéjiàng,ketchup,"ketchup, sauce tomate",Food & cuisine,6+,2026-08,collected,no
+番茄 (蕃茄),fānqié,tomato,tomate,Food & cuisine,4,2026-10,collected,no
+茄子,qiézi,eggplant,aubergine,Food & cuisine,4,2026-10,collected,no
+豆干,dòugān,dried tofu,tofu séché,Food & cuisine,6+,2026-10,collected,no
+青酱,qīngjiàng,pesto,pesto,Food & cuisine,6+,2026-10,collected,no
+生姜,shēngjiāng,fresh ginger,gingembre frais,Food & cuisine,5,2026-10,collected,no
+燕窝,yànwō,edible bird's nest,nid d'hirondelle comestible,Food & cuisine,6+,2026-10,collected,no
+粤菜,yuècài,Cantonese cuisine,cuisine cantonaise,Food & cuisine,5,2026-09,collected,no
+淮扬菜,Huáiyángcài,Huaiyang cuisine (mild flavours),cuisine Huaiyang (口味比较淡 : goût plutôt léger),Food & cuisine,6+,2026-10,collected,no
+本帮菜,běnbāngcài,traditional Shanghainese cuisine,cuisine shanghaïenne traditionnelle,Food & cuisine,6+,,suggested,no
+浓油赤酱,nóngyóu chìjiàng,"thick oil, red sauce: Shanghai's sweet-savory style","« huile épaisse, sauce rouge » : le style sucré-salé de Shanghai",Food & cuisine,6+,,suggested,no
+清淡,qīngdàn,"light, mildly seasoned","léger, peu assaisonné",Food & cuisine,5,,suggested,no
+菠菜,bōcài,spinach,épinards,Food & cuisine,5,2026-11,collected,no
+竹笋,zhúsǔn,bamboo shoots,pousses de bambou,Food & cuisine,6,2026-11,collected,no
+稻香,dàoxiāng,fragrance of rice paddies (also a Jay Chou song),parfum des rizières (aussi une chanson de Jay Chou),Food & cuisine,6+,2026-11,collected,no
+乘客,chéngkè,passenger,passager,"Travel, transport & paperwork",4,2026-06,collected,yes
+航空公司,hángkōng gōngsī,airline,compagnie aérienne,"Travel, transport & paperwork",4,2026-06,collected,yes
+直飞,zhífēi,direct flight,vol direct,"Travel, transport & paperwork",5,2026-06,collected,yes
+转机,zhuǎnjī,to change planes,faire une correspondance (vol),"Travel, transport & paperwork",5,,suggested,yes
+改签,gǎiqiān,to change a ticket,"changer son billet (date, train, vol)","Travel, transport & paperwork",6,,suggested,yes
+时差,shíchā,"time difference, jet lag",décalage horaire,"Travel, transport & paperwork",5,2026-10,collected,yes
+倒时差,dǎo shíchā,to get over jet lag,récupérer du décalage horaire,"Travel, transport & paperwork",6,,suggested,yes
+绕路,ràolù,to take a detour,faire un détour,"Travel, transport & paperwork",5,2026-10,collected,yes
+被撞,bèi zhuàng,to be hit (accident),être percuté (accident),"Travel, transport & paperwork",4,2026-10,collected,yes
+轮渡,lúndù,ferry,ferry,"Travel, transport & paperwork",6+,2026-06,collected,no
+摆渡,bǎidù,to ferry across; shuttle,"faire traverser en bac, faire la navette","Travel, transport & paperwork",6+,2026-06,collected,no
+异地,yìdì,"elsewhere, far away (long-distance)","ailleurs, à distance (异地恋 : relation à distance)","Travel, transport & paperwork",5,2026-06,collected,yes
+签证,qiānzhèng,visa,visa,"Travel, transport & paperwork",4,2026-05,collected,yes
+免签,miǎnqiān,visa exemption,exemption de visa,"Travel, transport & paperwork",6,,suggested,yes
+有效期,yǒuxiàoqī,validity period,durée de validité,"Travel, transport & paperwork",4,2026-05,collected,yes
+领事馆,lǐngshìguǎn,consulate,consulat,"Travel, transport & paperwork",5,2026-10,collected,yes
+申请过程,shēnqǐng guòchéng,application process,processus de candidature / demande,"Travel, transport & paperwork",6+,2026-05,collected,yes
+期限,qīxiàn,deadline,"délai, échéance","Travel, transport & paperwork",4,2026-04;2026-06,collected,yes
+归还,guīhuán,"to return, give back","restituer, rendre","Travel, transport & paperwork",5,2026-04,collected,yes
+景点,jǐngdiǎn,"scenic spot, sight",site touristique,"Travel, transport & paperwork",5,2026-11,collected,yes
+十字路口,shízì lùkǒu,"crossroads, intersection",carrefour,"Travel, transport & paperwork",5,2026-11,collected,yes
+临时停车,línshí tíngchē,"temporary stop, short-term parking",arrêt temporaire,"Travel, transport & paperwork",6,2026-11,collected,no
+车牌号,chēpáihào,licence plate number,numéro d'immatriculation,"Travel, transport & paperwork",6,2026-11,collected,no
+车祸,chēhuò,traffic accident,accident de la route,"Travel, transport & paperwork",5,2026-11,collected,yes
+赶过去,gǎn guòqù,to rush over (there),se précipiter là-bas,"Travel, transport & paperwork",5,2026-11,collected,no
+卖光了,mài guāng le,sold out,"tout est vendu, épuisé","Shopping, money & consumption",3,2026-06,collected,yes
+免费,miǎnfèi,free of charge,gratuit,"Shopping, money & consumption",4,2026-06,collected,yes
+费用,fèiyong,"cost, fees","frais, coût","Shopping, money & consumption",4,2026-06,collected,yes
+划算,huásuàn,"worth it, a good deal","avantageux, une bonne affaire","Shopping, money & consumption",5,2026-06,collected,yes
+性价比,xìngjiàbǐ,value for money,rapport qualité-prix,"Shopping, money & consumption",6,,suggested,yes
+质量,zhìliàng,quality,qualité,"Shopping, money & consumption",4,2026-05,collected,yes
+豪华,háohuá,luxurious,luxueux,"Shopping, money & consumption",5,2026-10,collected,yes
+提领,tílǐng,"to withdraw (funds, goods)","retirer (fonds, marchandise)","Shopping, money & consumption",5,2026-05,collected,no
+满减,mǎnjiǎn,discount above a spending threshold,remise à partir d'un montant (满300减50),"Shopping, money & consumption",6+,,suggested,yes
+退货,tuìhuò,to return an item,retourner un article,"Shopping, money & consumption",5,,suggested,yes
+理性消费,lǐxìng xiāofèi,rational consumption,consommation raisonnée,"Shopping, money & consumption",6,,suggested,yes
+长期主义,chángqī zhǔyì,long-termism,le long-termisme,"Shopping, money & consumption",6+,2026-08,collected,no
+简历,jiǎnlì,"CV, resume",CV,"Work, business & career",4,2026-04,collected,yes
+具体,jùtǐ,"concrete, specific","concret, précis","Work, business & career",4,2026-04,collected,yes
+回复,huífù,"to reply (message, email)","répondre (message, e-mail)","Work, business & career",5,2026-04,collected,yes
+监督,jiāndū,to supervise,"superviser, contrôler","Work, business & career",5,2026-04,collected,yes
+调查,diàochá,"investigation, survey","enquête, étude","Work, business & career",5,2026-04,collected,yes
+本钱,běnqián,capital; asset,capital ; atout,"Work, business & career",5,2026-04,collected,yes
+股东,gǔdōng,shareholder,actionnaire,"Work, business & career",5,2026-04,collected,yes
+类型,lèixíng,"type, category","type, catégorie","Work, business & career",5,2026-04,collected,yes
+支持,zhīchí,to support,"soutenir, soutien","Work, business & career",3,2026-05,collected,yes
+竞争,jìngzhēng,competition,"concurrence, compétition","Work, business & career",3,2026-05;2026-10,collected,yes
+技巧 / 技能 / 技术,jìqiǎo / jìnéng / jìshù,knack / skill / technology,"astuce, technique / compétence / technologie","Work, business & career",4,2026-05,collected,yes
+精英,jīngyīng,elite,élite,"Work, business & career",4,2026-05,collected,yes
+妥协,tuǒxié,to compromise,faire un compromis,"Work, business & career",4,2026-05,collected,yes
+前列,qiánliè,front rank,premier rang (走在前列),"Work, business & career",5,2026-05,collected,yes
+边际,biānjì,limit; marginal,limite ; marginal (économie),"Work, business & career",5,2026-05,collected,yes
+代表,dàibiǎo,to represent; representative,"représenter, représentant","Work, business & career",5,2026-05;2026-11,collected,yes
+开发,kāifā,"to develop (software, market)","développer (logiciel, marché)","Work, business & career",5,2026-05,collected,yes
+高压,gāoyā,high pressure,forte pression,"Work, business & career",5,2026-05,collected,yes
+抠图,kōutú,to cut out an image,détourer une image,"Work, business & career",6+,2026-05,collected,no
+破冰者,pòbīngzhě,icebreaker (person),brise-glace (personne qui détend l'atmosphère),"Work, business & career",6+,2026-05,collected,no
+优势 / 劣势,yōushì / lièshì,strength / weakness,atout / point faible,"Work, business & career",6+,2026-05,collected,yes
+弱势,ruòshì,weak position,position de faiblesse,"Work, business & career",6,2026-10,collected,yes
+甲方 / 乙方,jiǎfāng / yǐfāng,the client / the contractor,le client / le prestataire,"Work, business & career",6+,2026-05,collected,no
+仔细阅读条款,zǐxì yuèdú tiáokuǎn,to read the terms carefully,lire attentivement les clauses,"Work, business & career",6+,2026-05,collected,no
+名额,míng'é,"number of places, quota","nombre de places, quota","Work, business & career",5,2026-06,collected,yes
+顶尖,dǐngjiān,top-notch,de tout premier plan,"Work, business & career",6+,2026-06,collected,no
+提升,tíshēng,"to improve, promote","améliorer, promouvoir","Work, business & career",4,2026-08,collected,yes
+脱身,tuōshēn,"to get away, slip out","se dégager, s'éclipser","Work, business & career",5,2026-08,collected,yes
+目标,mùbiāo,goal,objectif,"Work, business & career",4,2026-09,collected,yes
+承担责任 / 承担义务,chéngdān zérèn / yìwù,to take responsibility / fulfil obligations,assumer ses responsabilités / ses obligations,"Work, business & career",4,2026-09,collected,yes
+规范,guīfàn,standard; standardized,norme ; normalisé,"Work, business & career",5,2026-09,collected,yes
+把握,bǎwò,"to seize, grasp","saisir, maîtriser (把握机会)","Work, business & career",5,2026-09,collected,yes
+走向,zǒuxiàng,"trend, direction","tendance, évolution","Work, business & career",5,2026-09,collected,yes
+危机,wēijī,crisis,crise,"Work, business & career",5,2026-09,collected,yes
+掌控 (掌控全局),zhǎngkòng (quánjú),to control (the big picture),contrôler (avoir la situation en main),"Work, business & career",6+,2026-09,collected,no
+整体状况,zhěngtǐ zhuàngkuàng,overall situation,situation globale,"Work, business & career",6+,2026-09,collected,no
+复盘,fùpán,"debrief, post-mortem review","débriefing, analyse a posteriori","Work, business & career",6+,2026-09,collected,no
+课题,kètí,"research topic, problem to solve","sujet de recherche, problématique","Work, business & career",6+,2026-09,collected,yes
+硬仗,yìngzhàng,"tough battle, hard task","rude bataille, tâche ardue","Work, business & career",6+,2026-09,collected,no
+拓宽,tuòkuān,to broaden,élargir (视野、思路),"Work, business & career",6+,2026-09,collected,no
+统合,tǒnghé,"to integrate, bring together","fédérer, intégrer","Work, business & career",6,2026-10,collected,yes
+项目,xiàngmù,project,projet,"Work, business & career",4,2026-10,collected,yes
+外企,wàiqǐ,foreign company,entreprise étrangère,"Work, business & career",5,2026-10,collected,yes
+总部 / 本部,zǒngbù / běnbù,headquarters / main office,"siège social / siège, campus principal","Work, business & career",6,2026-10,collected,yes
+编制,biānzhì,civil-service tenure; to draw up,poste statutaire (fonctionnaire) ; établir (un plan),"Work, business & career",6,2026-10,collected,yes
+考编,kǎo biān,to sit the civil-service exam,passer un concours de la fonction publique,"Work, business & career",6+,,suggested,no
+铁饭碗,tiěfànwǎn,iron rice bowl: job for life,« bol de riz en fer » : emploi à vie,"Work, business & career",6+,,suggested,no
+打工人,dǎgōngrén,ordinary wage earner (self-mocking),salarié lambda (autodérision),"Work, business & career",6+,,suggested,no
+对齐,duìqí,to align (corporate jargon),s'aligner (jargon corporate),"Work, business & career",6+,,suggested,no
+自我管理 / 自我控制,zìwǒ guǎnlǐ / zìwǒ kòngzhì,self-management / self-control,autogestion / maîtrise de soi,"Work, business & career",6,2026-10,collected,yes
+迅速,xùnsù,"swift, rapid","rapide, prompt","Work, business & career",5,2026-10,collected,yes
+上岗,shànggǎng,to take up a post,prendre son poste,"Work, business & career",6,2026-11,collected,no
+培训,péixùn,training,formation,"Work, business & career",5,2026-11,collected,yes
+应对,yìngduì,"to respond to, deal with","faire face à, réagir","Work, business & career",6,2026-11,collected,yes
+措施,cuòshī,"measure, step (适当的应对措施)",mesure (适当的应对措施),"Work, business & career",5,2026-11,collected,yes
+状况,zhuàngkuàng,"condition, state","état, situation","Work, business & career",5,2026-11,collected,yes
+汇报 / 周报,huìbào / zhōubào,to report (to superiors) / weekly report,faire un compte rendu / rapport hebdomadaire,"Work, business & career",5,2026-11,collected,yes
+请假 / 临时请假,qǐngjià / línshí qǐngjià,to ask for leave / last-minute leave,demander un congé / congé de dernière minute,"Work, business & career",4,2026-11,collected,yes
+环节,huánjié,"step, stage (of a process)","étape, maillon","Work, business & career",6,2026-11,collected,yes
+有限,yǒuxiàn,limited,limité,"Work, business & career",5,2026-11,collected,yes
+一致,yízhì,"consistent, in agreement (跟我的看法一致)","d'accord, cohérent (跟我的看法一致)","Work, business & career",5,2026-11,collected,yes
+互动,hùdòng,to interact; interaction,interagir ; interaction,"Work, business & career",6,2026-11,collected,yes
+跳槽,tiàocáo,to change jobs,changer d'employeur,"Work, business & career",6,2026-11,collected,yes
+创立,chuànglì,to found (a company),fonder (公司就是我创立的),"Work, business & career",6,2026-11,collected,yes
+核心,héxīn,core,"noyau, cœur","Work, business & career",5,2026-11,collected,yes
+深层,shēncéng,deep-level,"profond, en profondeur","Work, business & career",6,2026-11,collected,no
+不合理,bù hélǐ,unreasonable,déraisonnable,"Work, business & career",5,2026-11,collected,yes
+落后,luòhòu,to fall behind; backward,être en retard ; arriéré,"Work, business & career",5,2026-11,collected,yes
+结论,jiélùn,conclusion,conclusion,"Work, business & career",5,2026-11,collected,yes
+扭转,niǔzhuǎn,"to turn around, reverse",renverser (une tendance),"Work, business & career",6,2026-11,collected,yes
+在建,zàijiàn,under construction,en construction,"Work, business & career",6+,2026-11,collected,no
+代码 / 文档,dàimǎ / wéndàng,code / document (file),code / document,"Work, business & career",6,2026-11,collected,yes
+文章,wénzhāng,article,"article, texte","Education, media & debate",3,2026-04,collected,yes
+奖学金,jiǎngxuéjīn,scholarship,bourse d'études,"Education, media & debate",4,2026-04,collected,yes
+字幕,zìmù,subtitles,sous-titres,"Education, media & debate",4,2026-04,collected,yes
+官方,guānfāng,official,officiel,"Education, media & debate",4,2026-04,collected,yes
+模仿,mófǎng,to imitate,imiter,"Education, media & debate",4,2026-04;2026-11,collected,yes
+传播,chuánbō,"to spread, disseminate","diffuser, propager","Education, media & debate",4,2026-04,collected,yes
+逻辑通畅,luójí tōngchàng,"clear, smooth logic",logique fluide,"Education, media & debate",6+,2026-04,collected,no
+预科,yùkē,foundation year,année préparatoire,"Education, media & debate",5,2026-05,collected,no
+打辩论,dǎ biànlùn,to compete in a debate,faire un débat (compétition),"Education, media & debate",6+,2026-05,collected,no
+弹舌,tánshé,to roll one's r's,rouler les r,"Education, media & debate",6+,2026-05,collected,no
+话题,huàtí,topic of conversation,sujet de conversation,"Education, media & debate",4,2026-06,collected,yes
+学霸,xuébà,top student,"crack, élève brillant","Education, media & debate",6+,2026-06,collected,no
+夏令营,xiàlìngyíng,summer camp,colonie de vacances,"Education, media & debate",3,2026-09,collected,yes
+采访,cǎifǎng,"to interview, report on","interviewer, faire un reportage","Education, media & debate",4,2026-09,collected,yes
+内容,nèiróng,content,contenu,"Education, media & debate",4,2026-09,collected,yes
+形式,xíngshì,"form, format","forme, format","Education, media & debate",4,2026-09,collected,yes
+选题,xuǎntí,"chosen topic, angle","sujet choisi, angle","Education, media & debate",6+,2026-09,collected,no
+读稿机器,dúgǎo jīqì,reading machine (soulless presenter),« machine à lire » (présentateur sans âme),"Education, media & debate",6+,2026-09,collected,no
+犀利,xīlì,"incisive, sharp","incisif, acéré","Education, media & debate",6+,2026-09,collected,no
+曲解,qūjiě,"to distort, misinterpret","déformer, mal interpréter","Education, media & debate",6+,2026-09,collected,no
+堪忧,kānyōu,worrying,préoccupant,"Education, media & debate",6+,2026-09,collected,no
+隐藏,yǐncáng,"to hide, conceal","cacher, dissimuler (图里隐藏着…)","Education, media & debate",5,2026-09,collected,yes
+角度,jiǎodù,angle; point of view,angle ; point de vue,"Education, media & debate",4,2026-10,collected,yes
+观察,guānchá,to observe,observer,"Education, media & debate",4,2026-10,collected,yes
+描述,miáoshù,to describe,décrire,"Education, media & debate",5,2026-10,collected,yes
+说服,shuōfú,to convince,convaincre (我被说服了),"Education, media & debate",5,2026-10,collected,yes
+综述,zōngshù,"overview, literature review","synthèse, revue de littérature","Education, media & debate",6,2026-10;2026-11,collected,no
+体罚,tǐfá,corporal punishment,châtiment corporel,"Education, media & debate",6,2026-10,collected,no
+自媒体,zìméitǐ,"independent media, content creators","médias indépendants, créateurs de contenu","Education, media & debate",6+,,suggested,no
+标题党,biāotídǎng,clickbait headlines,titres racoleurs (« clickbait »),"Education, media & debate",6+,,suggested,no
+术语,shùyǔ,"technical term, terminology",terme technique,"Education, media & debate",6,2026-11,collected,yes
+口诀,kǒujué,mnemonic rhyme,formule mnémotechnique,"Education, media & debate",6,2026-11,collected,no
+镜头,jìngtóu,camera lens; shot (film),objectif ; plan (cinéma),"Education, media & debate",5,2026-11,collected,yes
+曲折,qūzhé,winding; full of twists,sinueux ; plein de rebondissements,"Education, media & debate",6,2026-11,collected,yes
+现象,xiànxiàng,phenomenon,phénomène,"Education, media & debate",5,2026-11,collected,yes
+生活体验,shēnghuó tǐyàn,life experience,expérience de vie,"Education, media & debate",5,2026-11,collected,no
+认真,rènzhēn,"serious, conscientious","sérieux, consciencieux","Emotions, character & relationships",3,2026-04,collected,yes
+骄傲,jiāo'ào,proud; arrogant,fier ; orgueilleux (我为你骄傲),"Emotions, character & relationships",4,2026-04;2026-08,collected,yes
+幸运,xìngyùn,lucky,chanceux,"Emotions, character & relationships",4,2026-04,collected,yes
+善良,shànliáng,kind-hearted,"bon, gentil","Emotions, character & relationships",4,2026-04;2026-11,collected,yes
+勤奋,qínfèn,diligent,"travailleur, assidu","Emotions, character & relationships",4,2026-04,collected,yes
+单独,dāndú,"alone, one-on-one","seul, en tête-à-tête","Emotions, character & relationships",4,2026-04,collected,yes
+专一,zhuānyī,"faithful, single-minded","fidèle, constant (en amour)","Emotions, character & relationships",5,2026-04,collected,yes
+情绪 / 情绪稳定,qíngxù / qíngxù wěndìng,"emotion, mood / emotional stability","émotion, humeur / stabilité émotionnelle","Emotions, character & relationships",4,2026-04;2026-05;2026-09,collected,yes
+情绪价值,qíngxù jiàzhí,emotional value,« valeur émotionnelle » (ce qu'on apporte à l'autre),"Emotions, character & relationships",6+,,suggested,no
+翘二郎腿,qiào èrlángtuǐ,to cross one's legs,croiser les jambes,"Emotions, character & relationships",6+,2026-04,collected,no
+尴尬,gāngà,awkward,"gêné, gênant","Emotions, character & relationships",3,2026-05,collected,yes
+躲避,duǒbì,"to avoid, dodge","éviter, esquiver","Emotions, character & relationships",3,2026-05,collected,yes
+开放,kāifàng,open; to open up,ouvert ; s'ouvrir,"Emotions, character & relationships",3,2026-05,collected,yes
+眼神,yǎnshén,look in one's eyes,regard (expression des yeux),"Emotions, character & relationships",4,2026-05,collected,yes
+气氛,qìfēn,atmosphere,ambiance,"Emotions, character & relationships",4,2026-05,collected,yes
+满足,mǎnzú,to satisfy; satisfied,"satisfaire, satisfait","Emotions, character & relationships",4,2026-05,collected,yes
+相处,xiāngchǔ,to get along with,"s'entendre, vivre avec","Emotions, character & relationships",4,2026-05,collected,yes
+主动,zhǔdòng,to take the initiative,prendre l'initiative,"Emotions, character & relationships",4,2026-05,collected,yes
+丧失理智,sàngshī lǐzhì,to lose one's reason,perdre la raison,"Emotions, character & relationships",5,2026-05,collected,yes
+强势,qiángshì,"dominant, assertive","dominant, autoritaire","Emotions, character & relationships",5,2026-05,collected,yes
+过分,guòfèn,excessive,"excessif, exagéré","Emotions, character & relationships",5,2026-05,collected,yes
+称赞,chēngzàn,to praise,complimenter,"Emotions, character & relationships",5,2026-05,collected,yes
+吃亏,chīkuī,to lose out,"se faire avoir, y perdre","Emotions, character & relationships",5,2026-05,collected,yes
+调皮,tiáopí,mischievous,espiègle,"Emotions, character & relationships",4,2026-06,collected,yes
+打招呼,dǎ zhāohu,to greet,saluer,"Emotions, character & relationships",4,2026-06,collected,yes
+安慰,ānwèi,to comfort,consoler,"Emotions, character & relationships",4,2026-06,collected,yes
+原谅,yuánliàng,to forgive,pardonner,"Emotions, character & relationships",4,2026-06,collected,yes
+幼稚,yòuzhì,childish,puéril,"Emotions, character & relationships",5,2026-06,collected,yes
+心情,xīnqíng,mood,humeur,"Emotions, character & relationships",4,2026-08,collected,yes
+道歉 / 抱歉,dàoqiàn / bàoqiàn,to apologize / to be sorry,présenter des excuses / être désolé,"Emotions, character & relationships",4,2026-08,collected,yes
+怀疑,huáiyí,"to doubt, suspect","douter, soupçonner","Emotions, character & relationships",5,2026-08,collected,yes
+精致,jīngzhì,"refined, exquisite","raffiné, soigné","Emotions, character & relationships",5,2026-08,collected,yes
+食言 / 诺言,shíyán / nuòyán,to break one's word / promise,manquer à sa parole / promesse,"Emotions, character & relationships",5,2026-08;2026-10,collected,yes
+伶俐,línglì,"clever, quick-witted","vif, éveillé","Emotions, character & relationships",6+,2026-08,collected,no
+有教养,yǒu jiàoyǎng,well-mannered,bien élevé,"Emotions, character & relationships",6+,2026-08,collected,no
+矫情,jiǎoqing,"affected, overly dramatic","faire des manières, en faire trop","Emotions, character & relationships",6+,2026-08,collected,no
+小性子,xiǎoxìngzi,petty temper,"caprices, petite humeur","Emotions, character & relationships",6+,2026-08,collected,no
+显眼,xiǎnyǎn,conspicuous,"voyant, qui se remarque","Emotions, character & relationships",6+,2026-08,collected,no
+低调,dīdiào,"low-key, discreet","discret, profil bas","Emotions, character & relationships",6,,suggested,yes
+意识 (意识到),yìshí (yìshí dào),awareness / to realize,conscience / se rendre compte,"Emotions, character & relationships",4,2026-09,collected,yes
+逃避,táobì,"to escape, evade","fuir, se dérober","Emotions, character & relationships",4,2026-09,collected,yes
+反抗,fǎnkàng,"to resist, rebel","résister, se rebeller","Emotions, character & relationships",5,2026-09,collected,yes
+边界,biānjiè,boundary,"limite, frontière","Emotions, character & relationships",5,2026-09,collected,yes
+边界感,biānjiègǎn,sense of boundaries,sens des limites (respect de l'espace d'autrui),"Emotions, character & relationships",6+,,suggested,yes
+好说话 / 随和,hǎo shuōhuà / suíhe,accommodating / easygoing,arrangeant / facile à vivre,"Emotions, character & relationships",5,2026-10,collected,yes
+社交压力,shèjiāo yālì,social pressure,pression sociale,"Emotions, character & relationships",6,2026-10,collected,yes
+社恐 / 社牛,shèkǒng / shèniú,socially anxious / socially fearless,grand timide / à l'aise avec tout le monde,"Emotions, character & relationships",6+,,suggested,no
+沟通,gōutōng,to communicate,communiquer,"Emotions, character & relationships",5,2026-10,collected,yes
+冲突,chōngtū,conflict,conflit (避免冲突、内心的冲突),"Emotions, character & relationships",5,2026-10,collected,yes
+委婉,wěiwǎn,"tactful, indirect","avec tact, indirect","Emotions, character & relationships",6,2026-10,collected,yes
+严厉,yánlì,"stern, strict","sévère, strict (严厉批评)","Emotions, character & relationships",5,2026-10,collected,yes
+震惊,zhènjīng,shocked,"choqué, stupéfait","Emotions, character & relationships",5,2026-10,collected,yes
+可怜,kělián,pitiful,"pitoyable, pauvre (de lui)","Emotions, character & relationships",4,2026-10,collected,yes
+诱惑,yòuhuò,temptation; to tempt,"tentation, tenter","Emotions, character & relationships",6,2026-10,collected,yes
+害 / 伤害,hài / shānghài,to harm / to hurt,nuire / blesser,"Emotions, character & relationships",4,2026-10,collected,yes
+不妥,bùtuǒ,inappropriate,"inapproprié, maladroit","Emotions, character & relationships",6,2026-10,collected,yes
+抱负,bàofù,ambition,"ambition, aspiration","Emotions, character & relationships",6,2026-10,collected,yes
+才智,cáizhì,talent and wisdom,talent et intelligence,"Emotions, character & relationships",6,2026-10,collected,yes
+情商,qíngshāng,emotional intelligence,intelligence émotionnelle,"Emotions, character & relationships",6,,suggested,yes
+疯狂,fēngkuáng,"crazy, frenzied","fou, frénétique","Emotions, character & relationships",5,2026-11,collected,yes
+迷茫,mímáng,"lost, confused (about the future)","perdu, désorienté","Emotions, character & relationships",6,2026-11,collected,yes
+做作,zuòzuo,"affected, unnatural","affecté, maniéré","Emotions, character & relationships",6,2026-11,collected,no
+心境,xīnjìng,state of mind,état d'esprit,"Emotions, character & relationships",6,2026-11,collected,no
+迷迷糊糊,mímihūhū,"dazed, half-asleep","à moitié endormi, dans le brouillard","Emotions, character & relationships",6,2026-11,collected,no
+怀乡 / 怀友,huáixiāng / huáiyǒu,to be homesick / to miss a friend,avoir le mal du pays / regretter un ami,"Emotions, character & relationships",6+,2026-11,collected,no
+充满,chōngmǎn,to be full of,être rempli de,"Emotions, character & relationships",5,2026-11,collected,yes
+爱意 / 欢笑声,àiyì / huānxiàoshēng,affection / sound of laughter,affection / rires,"Emotions, character & relationships",6,2026-11,collected,no
+温暖,wēnnuǎn,warm,"chaleureux, tiède","Emotions, character & relationships",4,2026-11,collected,yes
+坚持,jiānchí,"to hold on, persist","tenir bon, persévérer","Emotions, character & relationships",4,2026-11,collected,yes
+真实,zhēnshí,"real, true","réel, vrai","Emotions, character & relationships",5,2026-11,collected,yes
+力量,lìliang,"strength, power",force,"Emotions, character & relationships",5,2026-11,collected,yes
+无良,wúliáng,unscrupulous,sans scrupules,"Emotions, character & relationships",6+,2026-11,collected,no
+未来,wèilái,future,avenir,"Society, politics & law",3,2026-04,collected,no
+团结,tuánjié,unity; to unite,"unité, s'unir","Society, politics & law",3,2026-04,collected,no
+繁荣,fánróng,prosperous,prospère,"Society, politics & law",4,2026-04,collected,yes
+政治 / 政策,zhèngzhì / zhèngcè,politics / policy,politique (vie politique) / politique (mesure),"Society, politics & law",4,2026-04,collected,yes
+富强,fùqiáng,rich and powerful,riche et puissant,"Society, politics & law",4,2026-04,collected,no
+政府,zhèngfǔ,government,gouvernement,"Society, politics & law",3,2026-05,collected,no
+保护,bǎohù,to protect,protéger,"Society, politics & law",3,2026-05,collected,no
+权益,quányì,rights and interests,droits et intérêts,"Society, politics & law",4,2026-05,collected,yes
+整治,zhěngzhì,"to clean up, crack down on","assainir, sévir contre","Society, politics & law",5,2026-05,collected,yes
+个人隐私,gèrén yǐnsī,personal privacy,vie privée,"Society, politics & law",6+,2026-05,collected,no
+议员 / 议院,yìyuán / yìyuàn,member of parliament / parliamentary chamber,parlementaire / chambre parlementaire,"Society, politics & law",6,2026-10;2026-11,collected,no
+受西方思想影响,shòu xīfāng sīxiǎng yǐngxiǎng,influenced by Western thought,influencé par la pensée occidentale,"Society, politics & law",5,2026-10,collected,no
+养老金,yǎnglǎojīn,pension,pension de retraite,"Society, politics & law",6,2026-10,collected,no
+延迟退休,yánchí tuìxiū,raising the retirement age,report de l'âge de la retraite,"Society, politics & law",6+,,suggested,yes
+老龄化,lǎolínghuà,population ageing,vieillissement de la population,"Society, politics & law",6+,,suggested,yes
+大龄 (大龄青年),dàlíng,older (unmarried),d'âge « avancé » (célibataire),"Society, politics & law",6+,2026-08,collected,no
+催婚,cuīhūn,to pressure someone to marry,pousser quelqu'un à se marier,"Society, politics & law",6+,,suggested,no
+早恋,zǎoliàn,puppy love,amour précoce (au collège/lycée),"Society, politics & law",6+,2026-04;2026-10,collected,no
+服兵役,fú bīngyì,to do military service,faire son service militaire,"Society, politics & law",5,2026-04,collected,no
+敌人 / 武器,dírén / wǔqì,enemy / weapon,ennemi / arme,"Society, politics & law",3,2026-05,collected,no
+攻击,gōngjī,to attack,attaquer,"Society, politics & law",5,2026-10,collected,yes
+颠覆,diānfù,"to overturn, subvert","renverser, subvertir","Society, politics & law",5,2026-04,collected,no
+接班人,jiēbānrén,successor,successeur,"Society, politics & law",5,2026-04,collected,no
+邪教,xiéjiào,cult,secte,"Society, politics & law",5,2026-04,collected,no
+宗教,zōngjiào,religion,religion,"Society, politics & law",5,2026-09,collected,yes
+诅咒,zǔzhòu,curse; to curse,"malédiction, maudire","Society, politics & law",6,2026-10,collected,no
+赌博 / 下赌注,dǔbó / xià dǔzhù,gambling / to place a bet,jeux d'argent / parier,"Society, politics & law",5,2026-04,collected,no
+犯 / 罪犯,fàn / zuìfàn,to commit (an offence) / criminal,commettre (une faute) / criminel,"Society, politics & law",5,2026-04;2026-09,collected,yes
+杀死,shāsǐ,to kill,tuer,"Society, politics & law",5,2026-04,collected,no
+作案现场,zuò'àn xiànchǎng,crime scene,scène de crime,"Society, politics & law",6+,2026-04,collected,no
+隐蔽,yǐnbì,"hidden, concealed","caché, dissimulé","Society, politics & law",5,2026-04,collected,no
+绑架 (道德绑架),bǎngjià (dàodé bǎngjià),to kidnap / moral blackmail,enlever / chantage moral,"Society, politics & law",5,2026-08,collected,yes
+抓人,zhuā rén,to arrest; gripping,arrêter qqn ; (fig.) captivant,"Society, politics & law",5,2026-10,collected,no
+饶命 / 放过,ráomìng / fàngguò,to spare someone's life / to let off,épargner la vie / laisser filer,"Society, politics & law",6,2026-10,collected,no
+议会,yìhuì,parliament,parlement,"Society, politics & law",6,2026-11,collected,no
+贫穷,pínqióng,"poor, impoverished",pauvre,"Society, politics & law",5,2026-11,collected,yes
+报案,bào'àn,to report a case to the police,porter plainte,"Society, politics & law",6,2026-11,collected,no
+警察 / 监控,jǐngchá / jiānkòng,police / surveillance cameras,police / vidéosurveillance,"Society, politics & law",5,2026-11,collected,yes
+恶作剧,èzuòjù,prank,"farce, mauvaise blague","Society, politics & law",6,2026-11,collected,yes
+胁迫,xiépò,to coerce,contraindre,"Society, politics & law",6,2026-11,collected,no
+干扰,gānrǎo,"to disturb, interfere","perturber, gêner","Society, politics & law",5,2026-11,collected,yes
+爆炸 / 炸弹,bàozhà / zhàdàn,to explode / bomb,exploser / bombe,"Society, politics & law",5,2026-11,collected,yes
+牢房,láofáng,prison cell,cellule de prison,"Society, politics & law",6,2026-11,collected,no
+间谍 / 海盗,jiàndié / hǎidào,spy / pirate,espion / pirate,"Society, politics & law",6,2026-11,collected,no
+挂电话,guà diànhuà,to hang up the phone,raccrocher,"Society, politics & law",4,2026-11,collected,no
+游泳,yóuyǒng,to swim,nager,"Leisure, sport & entertainment",3,2026-04,collected,no
+音乐会,yīnyuèhuì,concert,concert,"Leisure, sport & entertainment",4,2026-04,collected,yes
+空闲,kòngxián,free time,temps libre,"Leisure, sport & entertainment",5,2026-04,collected,yes
+业余水平,yèyú shuǐpíng,amateur level,niveau amateur,"Leisure, sport & entertainment",5,2026-04,collected,yes
+植物园,zhíwùyuán,botanical garden,jardin botanique,"Leisure, sport & entertainment",3,2026-05,collected,no
+节奏,jiézòu,"rhythm, pace",rythme,"Leisure, sport & entertainment",4,2026-05,collected,yes
+一首歌 / 歌手,yì shǒu gē / gēshǒu,a song / singer,une chanson / chanteur,"Leisure, sport & entertainment",3,2026-06,collected,no
+电视剧,diànshìjù,TV series,série télévisée,"Leisure, sport & entertainment",4,2026-06,collected,yes
+追剧 / 剧透,zhuījù / jùtòu,to binge-watch / spoiler,suivre une série assidûment / spoiler,"Leisure, sport & entertainment",6+,,suggested,no
+摇滚 / 民谣,yáogǔn / mínyáo,rock / folk,rock / folk,"Leisure, sport & entertainment",5,2026-06;2026-08,collected,no
+音响,yīnxiǎng,"speakers, sound system","enceinte, sono","Leisure, sport & entertainment",5,2026-06,collected,no
+潜水,qiánshuǐ,to dive; to lurk online,plonger ; (web) lire sans poster,"Leisure, sport & entertainment",5,2026-06;2026-11,collected,no
+攀爬,pānpá,to climb,"grimper, escalader","Leisure, sport & entertainment",6+,2026-06,collected,no
+密室逃脱,mìshì táotuō,escape room,escape game,"Leisure, sport & entertainment",6+,2026-06;2026-08,collected,no
+剧本杀,jùběnshā,murder-mystery role-play game,"murder party, jeu de rôle à scénario","Leisure, sport & entertainment",6+,2026-08,collected,no
+谜题,mítí,"puzzle, riddle",énigme,"Leisure, sport & entertainment",6+,2026-06,collected,no
+悬疑 / 悬念,xuányí / xuánniàn,suspense (genre) / suspense (tension),suspense (genre) / suspense (tension),"Leisure, sport & entertainment",5,2026-09;2026-10,collected,yes
+乒乓球,pīngpāngqiú,table tennis,ping-pong,"Leisure, sport & entertainment",4,2026-10,collected,no
+防守 / 回防,fángshǒu / huífáng,to defend / to fall back on defense,défendre / revenir en défense,"Leisure, sport & entertainment",6,2026-10,collected,no
+削球 / 搓球,xiāoqiú / cuōqiú,chop / push (table tennis),balle coupée (défense) / poussette,"Leisure, sport & entertainment",6+,2026-10,collected,no
+发球 / 扣球,fāqiú / kòuqiú,serve / smash,service / smash,"Leisure, sport & entertainment",6,,suggested,no
+雕塑,diāosù,sculpture,sculpture,"Leisure, sport & entertainment",6,2026-11,collected,no
+分享,fēnxiǎng,to share,partager,Internet & modern slang,4,2026-04,collected,no
+内卷,nèijuǎn,"involution, the rat race","involution, course épuisante",Internet & modern slang,6+,2026-04;2026-10,collected,no
+躺平,tǎngpíng,lying flat,« s'allonger à plat » : refuser la course,Internet & modern slang,6+,,suggested,no
+开盲盒,kāi mánghé,to open a blind box,ouvrir une boîte mystère,Internet & modern slang,6+,2026-04,collected,no
+吐槽,tǔcáo,"to rant, roast","râler, se moquer",Internet & modern slang,6+,2026-05,collected,no
+封号 / 被封,fēnghào / bèi fēng,to ban an account / to be banned,bannir un compte / être banni,Internet & modern slang,6+,2026-06,collected,no
+攻略,gōnglüè,"guide, itinerary","guide, itinéraire conseillé",Internet & modern slang,5,2026-08,collected,no
+种草 / 拔草,zhòngcǎo / bácǎo,to make someone want to buy / to lose the urge,donner envie d'acheter / se faire passer l'envie,Internet & modern slang,6+,,suggested,no
+晕碳,yūntàn,carb coma,coup de barre après les glucides,Internet & modern slang,6+,2026-08,collected,no
+猎奇,lièqí,to seek the bizarre,chercher l'insolite,Internet & modern slang,6+,2026-08,collected,no
+行走的…,xíngzǒu de…,walking ... (walking gold),« … sur pattes » (行走的黄金 : de l'or sur pattes),Internet & modern slang,6+,2026-08,collected,no
+地狱 / 地狱笑话,dìyù / dìyù xiàohua,hell / dark humor,enfer / humour noir,Internet & modern slang,4,2026-09,collected,no
+显眼包,xiǎnyǎnbāo,attention-seeking clown,personne qui fait le pitre pour se faire remarquer,Internet & modern slang,6+,,suggested,no
+破防,pòfáng,to break down emotionally,"craquer, être touché en plein cœur",Internet & modern slang,6+,,suggested,no
+搭子,dāzi,activity buddy,partenaire d'activité (饭搭子、旅游搭子),Internet & modern slang,6+,,suggested,yes
+拉黑,lāhēi,to block (on WeChat),bloquer (sur WeChat),Internet & modern slang,6+,2026-11,collected,no
+极品,jípǐn,top-quality; (slang) a real piece of work,haut de gamme ; (argot) un sacré numéro,Internet & modern slang,6+,2026-11,collected,no
+玄学,xuánxué,metaphysics; (slang) inexplicable luck,métaphysique ; (argot) chance inexplicable,Internet & modern slang,6+,2026-11,collected,no
+摇粒绒,yáolìróng,polar fleece; nickname for fluffy white dogs,polaire ; surnom des chiens blancs frisés,Internet & modern slang,6+,2026-11,collected,no
+明媚,míngmèi,"bright, radiant",radieux (阳光明媚),"Nature, weather & science",5,2026-04,collected,yes
+地震,dìzhèn,earthquake,tremblement de terre,"Nature, weather & science",5,2026-04,collected,yes
+潮湿 / 湿润,cháoshī / shīrùn,damp (-) / moist (+),"humide, poisseux (–) / humide, hydraté (+)","Nature, weather & science",5,2026-08,collected,yes
+潮气,cháoqì,dampness,humidité ambiante,"Nature, weather & science",6+,2026-08,collected,no
+梅雨 (黄梅天),méiyǔ (huángméitiān),plum-rain season,saison des pluies de juin-juillet,"Nature, weather & science",6+,,suggested,yes
+发霉,fāméi,to go moldy,moisir,"Nature, weather & science",6,,suggested,yes
+结冰,jiébīng,to freeze,geler,"Nature, weather & science",5,2026-10,collected,yes
+溪流 / 荒漠,xīliú / huāngmò,stream / barren desert,ruisseau / désert aride,"Nature, weather & science",6+,2026-08,collected,no
+群岛 / 列岛,qúndǎo / lièdǎo,archipelago / island chain,archipel / chapelet d'îles,"Nature, weather & science",6,2026-10,collected,no
+栀子花 / 菊花,zhīzǐhuā / júhuā,gardenia / chrysanthemum,gardénia / chrysanthème,"Nature, weather & science",6,2026-10,collected,no
+处暑,chǔshǔ,Chushu solar term (end of heat),"Chushu, « fin des chaleurs » (terme solaire)","Nature, weather & science",6+,2026-06,collected,no
+节气 / 立冬,jiéqì / lìdōng,solar term / start of winter,terme solaire / début de l'hiver (7 nov.),"Nature, weather & science",6,,suggested,no
+发明,fāmíng,to invent; invention,"inventer, invention","Nature, weather & science",4,2026-06,collected,yes
+核电站,hédiànzhàn,nuclear power plant,centrale nucléaire,"Nature, weather & science",6+,2026-06,collected,no
+修船厂,xiūchuánchǎng,ship repair yard,chantier de réparation navale,"Nature, weather & science",6+,2026-06,collected,no
+玻璃水,bōlishuǐ,windshield washer fluid,lave-glace,"Nature, weather & science",6+,2026-06,collected,no
+凉快,liángkuai,pleasantly cool,frais (agréable),"Nature, weather & science",4,2026-11,collected,yes
+孔雀,kǒngquè,peacock,paon,"Nature, weather & science",6,2026-11,collected,no
+强光,qiángguāng,strong light,lumière vive,"Nature, weather & science",6,2026-11,collected,no
+传统,chuántǒng,tradition; traditional,"tradition, traditionnel","History, culture & palace dramas",3,2026-04;2026-05,collected,no
+年代 / 年代初,niándài / niándài chū,decade / early in the decade,décennie / début de la décennie,"History, culture & palace dramas",5,2026-06,collected,no
+租界,zūjiè,foreign concession,concession étrangère,"History, culture & palace dramas",6+,2026-06,collected,no
+石库门 / 弄堂,shíkùmén / lòngtáng,stone-gate house / Shanghai alleyway,maison à portail de pierre / ruelle shanghaïenne,"History, culture & palace dramas",6+,,suggested,no
+海派文化,hǎipài wénhuà,Haipai culture,"culture « Haipai », mélange Orient-Occident de Shanghai","History, culture & palace dramas",6+,,suggested,no
+功绩,gōngjì,"achievements, merits","hauts faits, mérites","History, culture & palace dramas",6+,2026-06,collected,no
+凯旋,kǎixuán,to return in triumph,revenir victorieux,"History, culture & palace dramas",6+,2026-09,collected,no
+扫盲,sǎománg,literacy campaign,alphabétisation (扫除文盲),"History, culture & palace dramas",6+,2026-05,collected,no
+法郎,fǎláng,franc (currency),franc (monnaie),"History, culture & palace dramas",6+,2026-05,collected,no
+儒家 (儒家思想),Rújiā (sīxiǎng),Confucianism,confucianisme,"History, culture & palace dramas",6,2026-10,collected,no
+古代 / 根本,gǔdài / gēnběn,antiquity / fundamental,Antiquité / fondamental,"History, culture & palace dramas",5,2026-10,collected,no
+生活气息,shēnghuó qìxī,feel of everyday life,"atmosphère de la vie quotidienne, côté vivant","History, culture & palace dramas",6+,2026-10,collected,no
+宫斗剧,gōngdòujù,palace-intrigue drama,série d'intrigues de palais,"History, culture & palace dramas",6+,,suggested,no
+皇上明鉴,huángshang míngjiàn,May Your Majesty judge wisely,« Que Sa Majesté en juge avec clairvoyance »,"History, culture & palace dramas",6+,2026-08,collected,no
+行礼,xínglǐ,"to bow, curtsy",faire la révérence,"History, culture & palace dramas",6+,2026-08,collected,no
+恩典,ēndiǎn,"favor, grace","faveur, grâce","History, culture & palace dramas",6+,2026-08,collected,no
+伺候 / 只管,cìhou / zhǐguǎn,to wait on / to just focus on,servir (qqn) / ne s'occuper que de,"History, culture & palace dramas",6+,2026-08,collected,no
+这般,zhèbān,"like this, to such a degree","ainsi, à ce point (这般守规矩)","History, culture & palace dramas",6+,2026-08,collected,no
+各自回宫吧,gèzì huí gōng ba,return to your own palaces,« Retournez chacune à votre palais »,"History, culture & palace dramas",6+,2026-10,collected,no
+本宫 / 臣妾,běngōng / chénqiè,We (an empress) / your humble servant (a consort),« Nous » (une impératrice) / « votre servante » (une concubine),"History, culture & palace dramas",6+,,suggested,no
+十二生肖,shí'èr shēngxiào,the 12 zodiac animals (子鼠、丑牛、寅虎、卯兔、辰龙、巳蛇、午马、未羊、申猴、酉鸡、戌狗、亥猪),les 12 animaux du zodiaque,"History, culture & palace dramas",5,2026-11,collected,no
+甲骨文,jiǎgǔwén,oracle-bone script,écriture ossécaille,"History, culture & palace dramas",6,2026-11,collected,no
+巫婆,wūpó,witch,sorcière,"History, culture & palace dramas",6,2026-11,collected,no
+看手相,kàn shǒuxiàng,to read palms,lire les lignes de la main,"History, culture & palace dramas",6,2026-11,collected,no
+毕竟,bìjìng,after all,après tout,"Grammar, connectors & measure words",4,2026-04,collected,yes
+之间,zhījiān,between,entre,"Grammar, connectors & measure words",5,2026-04,collected,yes
+场,chǎng,"MW: show, match, rain shower","classificateur : spectacle, match, pluie","Grammar, connectors & measure words",4,2026-04,collected,yes
+不愧,búkuì,to live up to,être digne de (不愧是…),"Grammar, connectors & measure words",5,2026-05,collected,yes
+愈发,yùfā,increasingly (written),"de plus en plus (écrit, = 越来越)","Grammar, connectors & measure words",6+,2026-08,collected,no
+落下,làxià,to fall behind,"prendre du retard, être distancé (落下很远)","Grammar, connectors & measure words",6,2026-08,collected,yes
+拖住,tuōzhù,"to hold back, stall","retenir, freiner","Grammar, connectors & measure words",6+,2026-08,collected,no
+起码,qǐmǎ,at least,au moins,"Grammar, connectors & measure words",4,2026-09,collected,yes
+整个,zhěnggè,"whole, entire",tout entier,"Grammar, connectors & measure words",4,2026-09;2026-10,collected,yes
+徐徐,xúxú,"slowly, gently (written)","lentement, doucement (écrit)","Grammar, connectors & measure words",6,2026-10,collected,no
+实现,shíxiàn,"to achieve, realize",réaliser (可以实现的),"Grammar, connectors & measure words",4,2026-10,collected,yes
+替代 / 不可替代的,tìdài / bùkě tìdài de,to replace / irreplaceable,remplacer / irremplaçable,"Grammar, connectors & measure words",6,2026-10,collected,yes
+该如何处理？,gāi rúhé chǔlǐ,how should this be handled?,comment faut-il gérer ça ?,"Grammar, connectors & measure words",5,2026-10,collected,yes
+座,zuò,"MW: mountain, island, building","cl. : montagne, île, bâtiment (一座山、一座岛)","Grammar, connectors & measure words",4,2026-10,collected,yes
+双,shuāng,MW: natural pair,"cl. : paire naturelle (yeux, mains, chaussures)","Grammar, connectors & measure words",3,2026-10,collected,yes
+副 / 对,fù / duì,MW: two-part object / couple,cl. : paire d'un seul objet (一副眼镜) / couple (一对夫妻),"Grammar, connectors & measure words",5,,suggested,yes
+组,zǔ,"MW: group, set","cl. : groupe, série (一组人)","Grammar, connectors & measure words",4,2026-10,collected,yes
+况且,kuàngqiě,"moreover, besides","de plus, d'ailleurs","Grammar, connectors & measure words",6,2026-11,collected,yes
+整片,zhěngpiàn,whole stretch (整片的西湖),toute l'étendue (整片的西湖),"Grammar, connectors & measure words",6,2026-11,collected,no
+绕着,ràozhe,"around, circling (绕着我们飞)",autour de (绕着我们飞),"Grammar, connectors & measure words",5,2026-11,collected,no
+来不及,láibují,"not enough time, too late",ne plus avoir le temps,"Grammar, connectors & measure words",4,2026-11,collected,yes
+幸亏,xìngkuī,fortunately,heureusement,"Grammar, connectors & measure words",5,2026-11,collected,yes
+拽住,zhuàizhù,to grab hold of (一把拽住不放),attraper et ne pas lâcher,"Grammar, connectors & measure words",6+,2026-11,collected,no
+原来如此,yuánlái rúcǐ,"oh, so that's it!","ah, c'est donc ça !","Chengyu, proverbs & idioms",4,2026-04,collected,no
+入乡随俗,rù xiāng suí sú,"when in Rome, do as the Romans do","à Rome, fais comme les Romains","Chengyu, proverbs & idioms",6+,2026-04,collected,no
+意气风发,yìqì fēngfā,full of drive,plein d'allant,"Chengyu, proverbs & idioms",5,2026-05,collected,no
+不屑一顾,búxiè yí gù,to disdain,ne pas daigner regarder,"Chengyu, proverbs & idioms",6+,2026-05,collected,no
+百发百中,bǎi fā bǎi zhòng,to hit the mark every time,faire mouche à chaque fois,"Chengyu, proverbs & idioms",6+,2026-05,collected,no
+照本宣科,zhào běn xuān kē,to read from the script without feeling,réciter son texte sans âme,"Chengyu, proverbs & idioms",6+,2026-05,collected,no
+惊弓之鸟,jīng gōng zhī niǎo,"once bitten, twice shy",chat échaudé craint l'eau froide,"Chengyu, proverbs & idioms",6+,2026-05,collected,no
+假仁假义,jiǎ rén jiǎ yì,"false kindness, hypocrisy","fausse bonté, hypocrisie","Chengyu, proverbs & idioms",6+,2026-06,collected,no
+食言而肥,shíyán ér féi,to go back on one's word,ne pas tenir parole,"Chengyu, proverbs & idioms",6+,2026-08,collected,no
+节哀顺变,jié'āi shùnbiàn,my deepest condolences,toutes mes condoléances,"Chengyu, proverbs & idioms",6+,2026-08,collected,no
+眼前一亮,yǎnqián yí liàng,to catch one's eye,taper dans l'œil,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+会心一笑,huìxīn yí xiào,a knowing smile,sourire complice,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+心头一暖,xīntóu yì nuǎn,to feel warmed at heart,avoir le cœur réchauffé,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+当头一棒,dāngtóu yí bàng,a rude shock,coup de massue,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+运筹帷幄,yùn chóu wéi wò,to plan strategy behind the scenes,élaborer la stratégie en coulisses,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+知己知彼，百战不殆,"zhī jǐ zhī bǐ, bǎi zhàn bú dài",know yourself and your enemy,connais-toi et connais l'adversaire,"Chengyu, proverbs & idioms",6+,,suggested,no
+软肋,ruǎnlèi,Achilles' heel,talon d'Achille,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+浪子回头,làngzǐ huítóu,the prodigal son returns,le fils prodigue revient,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+夜不归宿,yè bù guī sù,to stay out all night,découcher,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+竹篮打水一场空,zhúlán dǎ shuǐ yì chǎng kōng,all in vain,« puiser l'eau avec un panier » : efforts vains,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+巧妇难为无米之炊,qiǎofù nán wéi wú mǐ zhī chuī,even the best cook can't cook without rice,même la meilleure cuisinière ne cuit pas sans riz,"Chengyu, proverbs & idioms",6+,2026-09,collected,no
+麻木不仁,mámù bù rén,"callous, apathetic","insensible, indifférent","Chengyu, proverbs & idioms",6+,2026-11,collected,no
+漠不关心,mò bù guānxīn,indifferent,indifférent,"Chengyu, proverbs & idioms",6+,2026-11,collected,no
+无理取闹,wúlǐ qǔnào,to make a fuss for no reason,faire une scène sans raison,"Chengyu, proverbs & idioms",6+,2026-11,collected,no
+无家可归,wú jiā kě guī,homeless (无家可归者: a homeless person),sans abri (无家可归者 : un SDF),"Chengyu, proverbs & idioms",6+,2026-11,collected,no
+仁者见仁，智者见智,"rénzhě jiàn rén, zhìzhě jiàn zhì",opinions differ,chacun voit midi à sa porte,"Chengyu, proverbs & idioms",6+,2026-11,collected,no
+抛砖引玉,pāo zhuān yǐn yù,to offer a modest idea to draw out better ones,lancer une idée pour en susciter de meilleures,"Chengyu, proverbs & idioms",6+,2026-11,collected,no
+调虎离山,diào hǔ lí shān,to lure the tiger from the mountain (a diversion),attirer le tigre hors de la montagne (diversion),"Chengyu, proverbs & idioms",6+,2026-11,collected,no
+吃不了兜着走,chī bu liǎo dōuzhe zǒu,you'll pay for it,tu vas le regretter,"Chengyu, proverbs & idioms",6+,2026-11,collected,no
+浮出水面,fúchū shuǐmiàn,"to surface, come to light","refaire surface, apparaître","Chengyu, proverbs & idioms",6+,2026-11,collected,no
+人在前面飞，魂在后面追,"rén zài qiánmiàn fēi, hún zài hòumiàn zhuī","(slang) body racing ahead, soul chasing behind: dazed after a thrill ride or a rush","(argot) le corps file, l'âme court derrière","Chengyu, proverbs & idioms",6+,2026-11,collected,no
+细化,xìhuà,"to refine, break down in detail","détailler, affiner",Science & technology,6+,2026-11,collected,no
+预测,yùcè,"to predict, forecast",prévoir,Science & technology,6,2026-11,collected,yes
+特征值,tèzhēngzhí,eigenvalue,valeur propre,Science & technology,6+,2026-11,collected,no
+输入,shūrù,input; to input,entrée ; saisir,Science & technology,5,2026-11,collected,yes
+投影,tóuyǐng,projection,projection,Science & technology,6,2026-11,collected,no
+旋量,xuánliàng,"screw, twist (screw theory); spinor",torseur (théorie des vis) ; spineur,Science & technology,6+,2026-11,collected,no
+刚性变换 / 刚性运动,gāngxìng biànhuàn / yùndòng,rigid transformation / rigid motion,transformation / mouvement rigide,Science & technology,6+,2026-11,collected,no
+对应,duìyìng,to correspond to,correspondre à,Science & technology,5,2026-11,collected,yes
+超声采集,chāoshēng cǎijí,ultrasound acquisition,acquisition échographique,Science & technology,6+,2026-11,collected,no
+电磁,diàncí,electromagnetism,électromagnétisme,Science & technology,6,2026-11,collected,no
+惯性,guànxìng,inertia,inertie,Science & technology,6,2026-11,collected,no
+芯片,xīnpiàn,microchip,puce électronique,Science & technology,6,2026-11,collected,no
+机器人,jīqìrén,robot,robot,Science & technology,5,2026-11,collected,yes
+制造 / 制作,zhìzào / zhìzuò,to manufacture / to make,fabriquer (industriel) / réaliser,Science & technology,5,2026-11,collected,yes
+绍兴，浙江,"Shàoxīng, Zhèjiāng",city of yellow rice wine and Lu Xun,ville du vin jaune (黄酒) et de Lu Xun,Proper nouns & places,,2026-04,collected,no
+嘉兴，浙江,"Jiāxīng, Zhèjiāng",city of zongzi; where the CCP's 1st congress ended (1921),ville des zongzi ; lieu de clôture du 1er congrès du PCC (1921),Proper nouns & places,,2026-04,collected,no
+浦江郊野公园,Pǔjiāng Jiāoyě Gōngyuán,Pujiang country park (Shanghai),"parc périurbain de Pujiang (Minhang, Shanghai)",Proper nouns & places,,2026-04,collected,no
+陈毅,Chén Yì,first mayor of Shanghai after 1949,premier maire de Shanghai après 1949 (statue sur le Bund),Proper nouns & places,,2026-04,collected,no
+中国共产党,Zhōngguó Gòngchǎndǎng,Chinese Communist Party,Parti communiste chinois,Proper nouns & places,,2026-04,collected,no
+盐城，江苏,"Yánchéng, Jiāngsū",UNESCO-listed wetlands,"zones humides classées à l'UNESCO (cerfs du père David, grues)",Proper nouns & places,,2026-05,collected,no
+西沙群岛,Xīshā Qúndǎo,Paracel Islands,îles Paracels,Proper nouns & places,,2026-06,collected,no
+《后宫·甄嬛传》,Hòugōng · Zhēn Huán Zhuàn,TV series Empresses in the Palace (2011),série « Empresses in the Palace » (2011),Proper nouns & places,,2026-08,collected,no
+广东、云南、贵州、四川,"Guǎngdōng, Yúnnán, Guìzhōu, Sìchuān",southern and southwestern provinces,provinces du Sud et du Sud-Ouest,Proper nouns & places,,2026-10,collected,no
+香港,Xiānggǎng,Hong Kong,Hong Kong,Proper nouns & places,,2026-10,collected,no
+魁北克,Kuíběikè,Quebec,Québec,Proper nouns & places,,2026-10,collected,no
